@@ -11,6 +11,6 @@ pub fn parse(luac: Vec<u8>) -> FnResult<Vec<u8>> {
         .map_err(|e| WithReturnCode::from(e))
 }
 ```
-2. Build it as WASM `trunk build --release`
+2. Build it as WASM `cargo b -r --target wasm32-unknown-unknown` and load it to decompiler
 
 Refer to this repo: https://github.com/metaworm/openwrt-luac-parser
